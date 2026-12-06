@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "langchain-course",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "langchain_course",
+      "cwd": "${workspaceFolder}",
+      "justMyCode": false
+    }
+  ]
+}
